@@ -1,8 +1,9 @@
 // 僅供「加入主畫面」安裝需求使用：network-first + 同源快取備援，不快取跨網域 API 請求。
-const CACHE_NAME = 'mentors-panel-shell-v4';
+const CACHE_NAME = 'mentors-panel-shell-v5';
 const SHELL_FILES = [
   './',
   './index.html',
+  './feedback.js',
   './manifest.json',
   './personas-data.js',
   './icons/icon-192.png',
